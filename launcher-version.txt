@@ -1,1 +1,1 @@
-0.10.3|2e5a51ac16b71adfb6c99244a12425863db025ac9ad7bfb9a4363ca6c8c78dc2
+0.11.0|https://github.com/nailton386-arch/king-games-update/releases/download/launcher-v0.11.0/Launcher.exe|3d91aa2b668beb11c2744119b292394ffe60f14f02a1cbc29981cd627ee050f9
